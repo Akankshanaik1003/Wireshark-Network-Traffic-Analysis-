@@ -1,0 +1,46 @@
+# Task 4: Wireshark Network Traffic Analysis
+
+## 1. Introduction
+Network traffic analysis is a critical process in cybersecurity that enables analysts to inspect and understand data flowing through a network. **Wireshark** is an industry-standard open-source network protocol analyzer widely used for this purpose.
+
+The purpose of this task was to:
+- Capture real-time network traffic using Wireshark.  
+- Analyze the captured packets to identify signs of malicious or suspicious activity.  
+- Document the findings with supporting evidence.  
+- Save the capture files in `.pcap` format and upload them to a GitHub repository for further analysis.  
+
+---
+
+## 2. Objectives
+1. Capture live network traffic on a specified interface using Wireshark.  
+2. Apply relevant filters to focus on specific protocols such as **DNS, HTTP, TCP, and UDP**.  
+3. Identify abnormal or malicious network behaviors, including:  
+   - Suspicious DNS requests (e.g., requests to unknown or random domains).  
+   - Unusual traffic patterns, such as repeated failed connection attempts.  
+   - Indicators of reconnaissance activity (e.g., port scanning).  
+   - Outbound traffic to suspicious or non-standard destinations.  
+4. Save the captured packets in `.pcap` format.  
+5. Upload `.pcap` files and documentation to a GitHub repository.  
+
+---
+
+## 3. Tools and Environment
+- **Tool:** Wireshark (latest stable version).  
+- **Operating System:** Kali Linux Virtual Machine.  
+- **Network Mode:** NAT/Bridged mode for real internet access and packet capture.  
+- **Repository:** GitHub repository created for storing `.pcap` files and related documentation.  
+
+---
+
+## 4. Methodology
+
+### Step 1: Starting Wireshark
+- Wireshark was launched, and the active network interface (`eth0` for wired or `wlan0` for wireless) was selected for packet capture.  
+
+### Step 2: Capturing Traffic
+- Live traffic capture was initiated while performing activities such as browsing websites, generating DNS queries, and accessing HTTP pages.  
+- After sufficient data was collected, the capture was stopped.  
+
+### Step 3: Applying Filters
+Filters were applied to narrow down analysis:  
+- **DNS Traffic:**  
